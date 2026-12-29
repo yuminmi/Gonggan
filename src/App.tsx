@@ -100,7 +100,7 @@ export default function App() {
   return (
     <div className="app">
       <aside className="panel">
-        <h1>Room Stager</h1>
+        <h1>Gonggan</h1>
         <p className="hint">방 사진 한 장 → 깊이 추정 → 3D 포인트 클라우드</p>
 
         <label className="file">
