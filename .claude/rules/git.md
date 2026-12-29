@@ -11,4 +11,6 @@
 - Do not discard existing changes without permission.
 - Never commit secrets or unnecessary generated artifacts.
 - Maintain an appropriate .gitignore file.
+- The user commits and pushes personally: suggest the commit message and commands, but do not run `git commit` or `git push`.
+- Never add Claude attribution (e.g. `Co-Authored-By: Claude`) to commits or PRs.
   

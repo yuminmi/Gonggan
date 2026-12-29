@@ -1,6 +1,9 @@
 
 # Project Guidelines
 
+> At the start of a session, read `docs/PROGRESS.md` for the current goal,
+> schedule, and next tasks. Update it when a task is finished.
+
 ## Core Principles
 
 - Understand before implementing.
